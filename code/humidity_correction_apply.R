@@ -214,7 +214,7 @@ for (isotope in c("dD", "d18O")) {
          x = "H2O (ppmv)", y = paste(iso_lab, "- offset from true"), color = "Analyzer")
 
   print(p)
-  if (save_plots) ggsave(paste0("plots/lhd/corrections/fulltest2/", site, "_by_window_", isotope, ".png"), p,
+  if (save_plots) ggsave(paste0("plots/lhd/corrections/", site, "_by_window_", isotope, ".png"), p,
          width = 12, height = 8, dpi = 200)
 
 
@@ -243,7 +243,7 @@ for (isotope in c("dD", "d18O")) {
     guides(color = guide_legend(override.aes = list(size = 4)))
 
   print(p)
-  if (save_plots) ggsave(paste0("plots/lhd/corrections/fulltest2/", site, "_1to1_", isotope, ".png"), p, width = 9, height = 7, dpi = 200)
+  if (save_plots) ggsave(paste0("plots/lhd/corrections/", site, "_1to1_", isotope, ".png"), p, width = 9, height = 7, dpi = 200)
 
   p <- ggplot(raw_cor, aes(x = .data[[amb_col]], y = .data[[cor_col]], color = humidity)) +
     geom_point(size = 0.3) +
@@ -256,7 +256,7 @@ for (isotope in c("dD", "d18O")) {
     coord_cartesian(ylim = lims, xlim = lims)
 
   print(p)
-  if (save_plots) ggsave(paste0("plots/lhd/corrections/fulltest2/", site, "_1to1_zoomed_", isotope, ".png"), p, width = 9, height = 7, dpi = 200)
+  if (save_plots) ggsave(paste0("plots/lhd/corrections/", site, "_1to1_zoomed_", isotope, ".png"), p, width = 9, height = 7, dpi = 200)
   
   
   ################################################################################
@@ -276,7 +276,7 @@ for (isotope in c("dD", "d18O")) {
     guides(color = guide_legend(override.aes = list(size = 4)))
 
   print(p)
-  if (save_plots) ggsave(paste0("plots/lhd/corrections/fulltest2/", site, "_over_time_", isotope, ".png"), p, width = 11, height = 6, dpi = 200)
+  if (save_plots) ggsave(paste0("plots/lhd/corrections/", site, "_over_time_", isotope, ".png"), p, width = 11, height = 6, dpi = 200)
 }
 
 
